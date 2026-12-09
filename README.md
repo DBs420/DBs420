@@ -3,44 +3,32 @@
 <img src="./black-hole.svg" alt="Debashis Senapati — Black Hole Banner" width="100%" />
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=7AA2F7&center=true&vCenter=true&width=550&lines=First-Year+B.Tech+CS+Student;Exploring+Code%2C+Creativity+%26+AI;Caffeine+Fueled.+Building+Things+Quietly." alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=FFAA44&center=true&vCenter=true&width=550&lines=First-Year+B.Tech+CS+Student;Exploring+Code%2C+Creativity+%26+AI;Caffeine+Fueled.+Building+Things+Quietly." alt="Typing SVG" />
 </a>
 
 <p>
-  <em>Building my future, one line of code at a time.</em>
-</p>
-
-<p>
-  <img src="https://komarev.com/ghpvc/?username=DBs420&label=Profile%20Views&color=7aa2f7&style=for-the-badge&base=23" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=DBs420&label=PROFILE%20VIEWS&color=ff8c1a&labelColor=0d0a14&style=for-the-badge&base=23" alt="Profile Views" />
 </p>
 
 </div>
 
 ---
 
-### 👨‍💻 About Me
-
-- 🎓 First-year **B.Tech Computer Science** student passionate about software development and artificial intelligence.
-- 🌱 Strengthening my core foundations in programming, problem-solving, and web technologies.
-- 💡 Exploring the intersection of **Code, Creativity, and AI**.
-- 🤝 Open to collaborating on beginner-friendly open-source projects and hackathons.
-
-### 🎯 Currently Focused On
-
-- 🧠 Data Structures, Algorithms, and problem-solving in **Python** & **Java**
-- 🌐 Building responsive web fundamentals with **HTML5, CSS3, and JavaScript**
-- 🚀 Learning Git workflows and shipping small, consistent projects
+<div align="center">
+  <img src="./about.svg" alt="About Me & Currently Focused On" width="100%" />
+</div>
 
 ---
 
 ### 🛠️ Tech Stack
 
 <div align="center">
-
-<a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=python,java,html,css,js,git&theme=dark" alt="Tech Stack: Python, Java, HTML5, CSS3, JavaScript, Git" />
-</a>
-
+  <img src="https://img.shields.io/badge/Python-0d0a14?style=for-the-badge&logo=python&logoColor=ffaa44" alt="Python" />
+  <img src="https://img.shields.io/badge/Java-0d0a14?style=for-the-badge&logo=openjdk&logoColor=ff8c1a" alt="Java" />
+  <img src="https://img.shields.io/badge/HTML5-0d0a14?style=for-the-badge&logo=html5&logoColor=ff7b00" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-0d0a14?style=for-the-badge&logo=css3&logoColor=7aa2f7" alt="CSS3" />
+  <img src="https://img.shields.io/badge/JavaScript-0d0a14?style=for-the-badge&logo=javascript&logoColor=ffe099" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Git-0d0a14?style=for-the-badge&logo=git&logoColor=ff7b00" alt="Git" />
 </div>
 
 ---
@@ -63,10 +51,10 @@
 
 <div align="center">
   <a href="https://linkedin.com/in/YOUR_LINKEDIN" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-0d0a14?style=for-the-badge&logo=linkedin&logoColor=7aa2f7" alt="LinkedIn" />
   </a>
   <a href="mailto:your.email@example.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-0d0a14?style=for-the-badge&logo=gmail&logoColor=ff9922" alt="Email" />
   </a>
 </div>
 

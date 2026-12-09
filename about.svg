@@ -1,0 +1,167 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 250" width="100%" height="100%">
+  <defs>
+    <!-- Card Background -->
+    <linearGradient id="card-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b0710" />
+      <stop offset="50%" stop-color="#07050a" />
+      <stop offset="100%" stop-color="#0d0806" />
+    </linearGradient>
+
+    <!-- Border Gradient -->
+    <linearGradient id="border-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff8c1a" stop-opacity="0.6" />
+      <stop offset="50%" stop-color="#7aa2f7" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#ffaa44" stop-opacity="0.6" />
+    </linearGradient>
+
+    <!-- Shimmer Sweep -->
+    <linearGradient id="shimmer" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0" />
+      <stop offset="50%" stop-color="#ffcf99" stop-opacity="0.055" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </linearGradient>
+
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <clipPath id="card-clip">
+      <rect x="2" y="2" width="896" height="246" rx="16" />
+    </clipPath>
+
+    <style>
+      @keyframes sweep {
+        0% { transform: translateX(-400px); }
+        100% { transform: translateX(1100px); }
+      }
+      @keyframes dot-blink {
+        0%, 100% { opacity: 0.35; }
+        50% { opacity: 1; }
+      }
+      @keyframes dash-flow {
+        to { stroke-dashoffset: -120; }
+      }
+      @keyframes twinkle {
+        0%, 100% { opacity: 0.15; }
+        50% { opacity: 0.85; }
+      }
+
+      .shimmer-bar {
+        animation: sweep 6s ease-in-out infinite;
+      }
+      .dot-live {
+        animation: dot-blink 2s ease-in-out infinite;
+      }
+      .flow-line {
+        animation: dash-flow 4.5s linear infinite;
+      }
+      .star {
+        animation: twinkle 3.5s ease-in-out infinite;
+      }
+
+      .section-title {
+        font-family: 'Segoe UI', 'Space Grotesk', sans-serif;
+        font-size: 13px;
+        font-weight: 600;
+        letter-spacing: 2.5px;
+        fill: #ffcf99;
+      }
+      .item-heading {
+        font-family: 'Segoe UI', sans-serif;
+        font-size: 13px;
+        font-weight: 600;
+        fill: #ffffff;
+      }
+      .item-sub {
+        font-family: 'Segoe UI', sans-serif;
+        font-size: 11.5px;
+        fill: #a99bbd;
+      }
+      .accent-amber {
+        fill: #ffaa44;
+      }
+      .accent-cyan {
+        fill: #7dcfff;
+      }
+    </style>
+  </defs>
+
+  <!-- Main Card -->
+  <rect x="2" y="2" width="896" height="246" rx="16" fill="url(#card-bg)" stroke="url(#border-grad)" stroke-width="1.5" />
+
+  <!-- Shimmer & Ambient Stars -->
+  <g clip-path="url(#card-clip)">
+    <rect x="0" y="0" width="220" height="250" fill="url(#shimmer)" transform="skewX(-18)" class="shimmer-bar" />
+    <circle cx="420" cy="30" r="1" fill="#ffffff" class="star" style="animation-delay: 0.4s;" />
+    <circle cx="860" cy="50" r="1.2" fill="#ffcf99" class="star" style="animation-delay: 1.5s;" />
+    <circle cx="60" cy="225" r="1" fill="#7aa2f7" class="star" style="animation-delay: 2.1s;" />
+    <circle cx="720" cy="220" r="1.2" fill="#ffffff" class="star" style="animation-delay: 0.9s;" />
+  </g>
+
+  <!-- Left Column: ABOUT ME -->
+  <circle cx="34" cy="30" r="4" fill="#ff9922" class="dot-live" filter="url(#glow)" />
+  <text x="48" y="34" class="section-title">ABOUT ME</text>
+  <line x1="28" y1="48" x2="420" y2="48" stroke="#2a1f36" stroke-width="1" />
+  <line x1="28" y1="48" x2="420" y2="48" stroke="#ff9922" stroke-width="1.5" stroke-dasharray="16 44" opacity="0.55" class="flow-line" />
+
+  <g transform="translate(32, 76)">
+    <!-- Row 1 -->
+    <circle cx="6" cy="-4" r="3" fill="#ff9922" filter="url(#glow)" />
+    <text x="20" y="0" class="item-heading">First-Year <tspan class="accent-amber">B.Tech CS</tspan> Student</text>
+    <text x="20" y="16" class="item-sub">Passionate about software development &amp; AI</text>
+
+    <!-- Row 2 -->
+    <circle cx="6" cy="40" r="3" fill="#ffaa44" filter="url(#glow)" />
+    <text x="20" y="44" class="item-heading">Strengthening Core Foundations</text>
+    <text x="20" y="60" class="item-sub">Programming, problem-solving &amp; web technologies</text>
+
+    <!-- Row 3 -->
+    <circle cx="6" cy="84" r="3" fill="#7aa2f7" filter="url(#glow)" />
+    <text x="20" y="88" class="item-heading">Exploring <tspan class="accent-cyan">Code · Creativity · AI</tspan></text>
+    <text x="20" y="104" class="item-sub">Building things quietly, one line at a time</text>
+
+    <!-- Row 4 -->
+    <circle cx="6" cy="128" r="3" fill="#ffcf99" filter="url(#glow)" />
+    <text x="20" y="132" class="item-heading">Open to Collaborate</text>
+    <text x="20" y="148" class="item-sub">Beginner-friendly open-source projects &amp; hackathons</text>
+  </g>
+
+  <!-- Center Divider -->
+  <line x1="450" y1="28" x2="450" y2="222" stroke="#2a1f36" stroke-width="1.5" />
+
+  <!-- Right Column: CURRENTLY FOCUSED ON -->
+  <circle cx="482" cy="30" r="4" fill="#7aa2f7" class="dot-live" style="animation-delay: 0.8s;" filter="url(#glow)" />
+  <text x="496" y="34" class="section-title" style="fill: #a9c1ff;">CURRENTLY FOCUSED ON</text>
+  <line x1="476" y1="48" x2="870" y2="48" stroke="#2a1f36" stroke-width="1" />
+  <line x1="476" y1="48" x2="870" y2="48" stroke="#7aa2f7" stroke-width="1.5" stroke-dasharray="16 44" opacity="0.55" class="flow-line" />
+
+  <g transform="translate(480, 76)">
+    <!-- Row 1 -->
+    <rect x="0" y="-10" width="12" height="12" rx="3" fill="#1b1524" stroke="#ff9922" stroke-width="1.2" />
+    <circle cx="6" cy="-4" r="2.2" fill="#ff9922" class="dot-live" />
+    <text x="22" y="0" class="item-heading">DSA &amp; Problem Solving</text>
+    <text x="22" y="16" class="item-sub">Practicing algorithms in <tspan class="accent-amber">Python</tspan> &amp; <tspan class="accent-amber">Java</tspan></text>
+
+    <!-- Row 2 -->
+    <rect x="0" y="34" width="12" height="12" rx="3" fill="#1b1524" stroke="#7aa2f7" stroke-width="1.2" />
+    <circle cx="6" cy="40" r="2.2" fill="#7aa2f7" class="dot-live" style="animation-delay: 0.5s;" />
+    <text x="22" y="44" class="item-heading">Responsive Web Fundamentals</text>
+    <text x="22" y="60" class="item-sub">Crafting interfaces with <tspan class="accent-cyan">HTML5, CSS3 &amp; JS</tspan></text>
+
+    <!-- Row 3 -->
+    <rect x="0" y="78" width="12" height="12" rx="3" fill="#1b1524" stroke="#ffaa44" stroke-width="1.2" />
+    <circle cx="6" cy="84" r="2.2" fill="#ffaa44" class="dot-live" style="animation-delay: 1s;" />
+    <text x="22" y="88" class="item-heading">Git Workflows &amp; Shipping</text>
+    <text x="22" y="104" class="item-sub">Version control &amp; consistent daily commits</text>
+
+    <!-- Row 4 -->
+    <rect x="0" y="122" width="12" height="12" rx="3" fill="#1b1524" stroke="#7dcfff" stroke-width="1.2" />
+    <circle cx="6" cy="128" r="2.2" fill="#7dcfff" class="dot-live" style="animation-delay: 1.4s;" />
+    <text x="22" y="132" class="item-heading">Caffeine-Fueled Iteration</text>
+    <text x="22" y="148" class="item-sub">Debugging life &amp; leveling up every day</text>
+  </g>
+</svg>
