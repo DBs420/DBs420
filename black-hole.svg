@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 450" width="100%" height="100%">
+  <defs>
+    
+    <radialGradient id="space-bg" cx="50%" cy="50%" r="70%">
+      <stop offset="0%" stop-color="#0a070e" />
+      <stop offset="40%" stop-color="#050308" />
+      <stop offset="100%" stop-color="#010103" />
+    </radialGradient>
+
+    
+    <radialGradient id="event-horizon" cx="50%" cy="50%" r="50%">
+      <stop offset="85%" stop-color="#000000" />
+      <stop offset="95%" stop-color="#0c0400" />
+      <stop offset="100%" stop-color="#ff6a00" stop-opacity="0.3" />
+    </radialGradient>
+
+    
+    <radialGradient id="photon-ring" cx="50%" cy="50%" r="50%">
+      <stop offset="80%" stop-color="#000000" stop-opacity="0" />
+      <stop offset="86%" stop-color="#ff7b00" stop-opacity="0.9" />
+      <stop offset="91%" stop-color="#ffb84d" stop-opacity="0.95" />
+      <stop offset="95%" stop-color="#ffe699" stop-opacity="1" />
+      <stop offset="98%" stop-color="#ff7b00" stop-opacity="0.5" />
+      <stop offset="100%" stop-color="#000000" stop-opacity="0" />
+    </radialGradient>
+
+    
+    <linearGradient id="disk-grad-1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffaa44" stop-opacity="0.2" />
+      <stop offset="30%" stop-color="#ffdd88" stop-opacity="0.8" />
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.95" />
+      <stop offset="70%" stop-color="#ffaa44" stop-opacity="0.8" />
+      <stop offset="100%" stop-color="#ff5500" stop-opacity="0.1" />
+    </linearGradient>
+
+    <linearGradient id="disk-grad-2" x1="100%" y1="0%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#ff6600" stop-opacity="0.1" />
+      <stop offset="40%" stop-color="#ffb347" stop-opacity="0.7" />
+      <stop offset="50%" stop-color="#fff5cc" stop-opacity="0.9" />
+      <stop offset="70%" stop-color="#ff8800" stop-opacity="0.6" />
+      <stop offset="100%" stop-color="#882200" stop-opacity="0" />
+    </linearGradient>
+
+    
+    <filter id="glow-heavy" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="16" result="blur1" />
+      <feGaussianBlur stdDeviation="6" result="blur2" />
+      <feMerge>
+        <feMergeNode in="blur1" />
+        <feMergeNode in="blur2" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <filter id="glow-light" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <style>
+      /* --- Animations --- */
+      @keyframes spin-cw {
+        from
