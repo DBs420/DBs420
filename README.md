@@ -50,12 +50,10 @@
 ### 📫 Connect With Me
 
 <div align="center">
-  <a href="https://linkedin.com/in/YOUR_LINKEDIN" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0d0a14?style=for-the-badge&logo=linkedin&logoColor=7aa2f7" alt="LinkedIn" />
-  </a>
-  <a href="mailto:your.email@example.com">
-    <img src="https://img.shields.io/badge/Email-0d0a14?style=for-the-badge&logo=gmail&logoColor=ff9922" alt="Email" />
-  </a>
+  <a href="https://bio-web-i32l.onrender.com/" target="_blank"><img src="https://img.shields.io/badge/Portfolio-0d0a14?style=for-the-badge&logo=googlechrome&logoColor=ffaa44" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/debashis-senapati-86121a414/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0d0a14?style=for-the-badge&logo=linkedin&logoColor=7aa2f7" alt="LinkedIn" /></a>
+  <a href="mailto:debashis7701@gmail.com"><img src="https://img.shields.io/badge/Gmail-0d0a14?style=for-the-badge&logo=gmail&logoColor=ff9922" alt="Gmail" /></a>
+  <a href="https://www.instagram.com/dev007a1/" target="_blank"><img src="https://img.shields.io/badge/Instagram-0d0a14?style=for-the-badge&logo=instagram&logoColor=ff7b00" alt="Instagram" /></a>
 </div>
 
 <br />
