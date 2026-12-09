@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi there, I'm Debashis Senapati 👋
+<img src="./black-hole.svg" alt="Debashis Senapati — Black Hole Banner" width="100%" />
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=7AA2F7&center=true&vCenter=true&width=550&lines=First-Year+B.Tech+CS+Student;Exploring+Code%2C+Creativity+%26+AI;Caffeine+Fueled.+Building+Things+Quietly." alt="Typing SVG" />
