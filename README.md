@@ -45,15 +45,16 @@
 
 ---
 
-### 📊 GitHub Stats
+### 📊 GitHub Stats & Telemetry
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=DBs420&show_icons=true&theme=tokyonight&hide_border=true&bg_color=1a1b27" alt="DBs420's GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DBs420&layout=compact&theme=tokyonight&hide_border=true&bg_color=1a1b27" alt="Top Languages" />
+  <img src="./stats.svg" alt="DBs420 Contribution Telemetry & Core Stack" width="100%" />
 </div>
 
+<br />
+
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=DBs420&theme=tokyonight&hide_border=true&background=1a1b27" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=DBs420&background=07050a&border=2a1f36&ring=ff9922&fire=ff7b00&currStreakNum=ffffff&sideNums=ffcf99&currStreakLabel=ff9922&sideLabels=d89852&dates=8b7b99&border_radius=12" alt="GitHub Streak" />
 </div>
 
 ---
@@ -68,3 +69,7 @@
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </div>
+
+<br />
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:07050a,50:ff7b00,100:07050a&height=90&section=footer&animation=fadeIn" width="100%" alt="Footer Wave" />

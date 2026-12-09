@@ -1,0 +1,231 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 250" width="100%" height="100%">
+  <defs>
+    <!-- Card Background -->
+    <linearGradient id="card-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b0710" />
+      <stop offset="50%" stop-color="#07050a" />
+      <stop offset="100%" stop-color="#0d0806" />
+    </linearGradient>
+
+    <!-- Animated Border Gradient -->
+    <linearGradient id="border-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff8c1a" stop-opacity="0.6" />
+      <stop offset="50%" stop-color="#7aa2f7" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#ffaa44" stop-opacity="0.6" />
+    </linearGradient>
+
+    <!-- Bar Gradients -->
+    <linearGradient id="bar-private" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ff6600" />
+      <stop offset="60%" stop-color="#ff9922" />
+      <stop offset="100%" stop-color="#ffe099" />
+    </linearGradient>
+
+    <linearGradient id="bar-public" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3b82f6" />
+      <stop offset="100%" stop-color="#7dcfff" />
+    </linearGradient>
+
+    <linearGradient id="ring-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff7b00" />
+      <stop offset="50%" stop-color="#ffe099" />
+      <stop offset="100%" stop-color="#ff9922" />
+    </linearGradient>
+
+    <!-- Shimmer Sweep -->
+    <linearGradient id="shimmer" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0" />
+      <stop offset="50%" stop-color="#ffcf99" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </linearGradient>
+
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3.5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <clipPath id="card-clip">
+      <rect x="2" y="2" width="896" height="246" rx="16" />
+    </clipPath>
+
+    <style>
+      @keyframes spin-cw {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+      }
+      @keyframes spin-ccw {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(-360deg); }
+      }
+      @keyframes pulse-soft {
+        0%, 100% { opacity: 0.7; transform: scale(1); }
+        50% { opacity: 1; transform: scale(1.04); }
+      }
+      @keyframes bar-grow {
+        0% { transform: scaleX(0); }
+        100% { transform: scaleX(1); }
+      }
+      @keyframes sweep {
+        0% { transform: translateX(-400px); }
+        100% { transform: translateX(1100px); }
+      }
+      @keyframes dot-blink {
+        0%, 100% { opacity: 0.35; }
+        50% { opacity: 1; }
+      }
+      @keyframes dash-flow {
+        to { stroke-dashoffset: -120; }
+      }
+
+      .ring-cw {
+        transform-origin: 135px 132px;
+        animation: spin-cw 14s linear infinite;
+      }
+      .ring-ccw {
+        transform-origin: 135px 132px;
+        animation: spin-ccw 20s linear infinite;
+      }
+      .ring-pulse {
+        transform-origin: 135px 132px;
+        animation: pulse-soft 4s ease-in-out infinite;
+      }
+      .shimmer-bar {
+        animation: sweep 5.5s ease-in-out infinite;
+      }
+      .bar-anim {
+        transform-box: fill-box;
+        transform-origin: left center;
+        animation: bar-grow 1.4s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+      }
+      .dot-live {
+        animation: dot-blink 2s ease-in-out infinite;
+      }
+      .flow-line {
+        animation: dash-flow 4s linear infinite;
+      }
+
+      .title {
+        font-family: 'Segoe UI', 'Space Grotesk', sans-serif;
+        font-size: 13px;
+        font-weight: 600;
+        letter-spacing: 2.5px;
+        fill: #ffcf99;
+      }
+      .big-num {
+        font-family: 'Segoe UI', 'Space Grotesk', sans-serif;
+        font-size: 34px;
+        font-weight: 700;
+        fill: #ffffff;
+      }
+      .label-sm {
+        font-family: 'Segoe UI', sans-serif;
+        font-size: 11px;
+        letter-spacing: 1px;
+        fill: #b8a9c9;
+      }
+      .stat-label {
+        font-family: 'Segoe UI', sans-serif;
+        font-size: 12.5px;
+        font-weight: 600;
+        fill: #e2e8f0;
+      }
+      .stat-val {
+        font-family: 'Segoe UI', monospace;
+        font-size: 13px;
+        font-weight: 700;
+        fill: #ffffff;
+      }
+      .pill-text {
+        font-family: 'Segoe UI', sans-serif;
+        font-size: 11px;
+        font-weight: 600;
+        fill: #ffdca8;
+      }
+    </style>
+  </defs>
+
+  <!-- Main Card -->
+  <rect x="2" y="2" width="896" height="246" rx="16" fill="url(#card-bg)" stroke="url(#border-grad)" stroke-width="1.5" />
+
+  <!-- Subtle Background Shimmer -->
+  <g clip-path="url(#card-clip)">
+    <rect x="0" y="0" width="220" height="250" fill="url(#shimmer)" transform="skewX(-18)" class="shimmer-bar" />
+    <!-- Subtle Grid Dots -->
+    <circle cx="40" cy="35" r="1" fill="#ffffff" opacity="0.2" />
+    <circle cx="840" cy="45" r="1.2" fill="#ffcf99" opacity="0.3" />
+    <circle cx="460" cy="220" r="1" fill="#7aa2f7" opacity="0.25" />
+    <circle cx="790" cy="210" r="1.2" fill="#ffffff" opacity="0.2" />
+  </g>
+
+  <!-- Section Header Left -->
+  <circle cx="34" cy="30" r="4" fill="#ff9922" class="dot-live" filter="url(#glow)" />
+  <text x="48" y="34" class="title">CONTRIBUTION TELEMETRY</text>
+
+  <!-- Animated Orbital Total Counter -->
+  <g class="ring-pulse">
+    <circle cx="135" cy="132" r="64" fill="none" stroke="#ff7b00" stroke-width="10" opacity="0.12" filter="url(#glow)" />
+  </g>
+  <g class="ring-cw">
+    <circle cx="135" cy="132" r="58" fill="none" stroke="url(#ring-grad)" stroke-width="4" stroke-dasharray="110 35 60 35" stroke-linecap="round" filter="url(#glow)" />
+    <circle cx="135" cy="74" r="3.5" fill="#fff3cc" filter="url(#glow)" />
+  </g>
+  <g class="ring-ccw">
+    <circle cx="135" cy="132" r="48" fill="none" stroke="#7aa2f7" stroke-width="2" stroke-dasharray="45 55 25 55" stroke-linecap="round" opacity="0.75" />
+  </g>
+
+  <text x="135" y="136" text-anchor="middle" class="big-num" filter="url(#glow)">139</text>
+  <text x="135" y="156" text-anchor="middle" class="label-sm">TOTAL</text>
+
+  <!-- Public vs Private Breakdown -->
+  <g transform="translate(230, 82)">
+    <!-- Private Contributions -->
+    <text x="0" y="0" class="stat-label">🔒 Private Contributions</text>
+    <text x="275" y="0" text-anchor="end" class="stat-val">128 <tspan fill="#ffaa44" font-size="11">(92.1%)</tspan></text>
+    <rect x="0" y="10" width="275" height="10" rx="5" fill="#1b1524" />
+    <rect x="0" y="10" width="253" height="10" rx="5" fill="url(#bar-private)" class="bar-anim" filter="url(#glow)" />
+
+    <!-- Public Contributions -->
+    <text x="0" y="54" class="stat-label">🌐 Public Contributions</text>
+    <text x="275" y="54" text-anchor="end" class="stat-val">11 <tspan fill="#7dcfff" font-size="11">(7.9%)</tspan></text>
+    <rect x="0" y="64" width="275" height="10" rx="5" fill="#1b1524" />
+    <rect x="0" y="64" width="26" height="10" rx="5" fill="url(#bar-public)" class="bar-anim" filter="url(#glow)" />
+
+    <!-- Status Line -->
+    <line x1="0" y1="102" x2="275" y2="102" stroke="#2c2238" stroke-width="1" />
+    <line x1="0" y1="102" x2="275" y2="102" stroke="#ff9922" stroke-width="1.5" stroke-dasharray="18 42" opacity="0.6" class="flow-line" />
+    <text x="0" y="124" class="label-sm" fill="#9d8fb0">Building quietly in private &amp; shipping to public</text>
+  </g>
+
+  <!-- Center Divider -->
+  <line x1="540" y1="30" x2="540" y2="220" stroke="#2a1f36" stroke-width="1.5" />
+
+  <!-- Section Header Right -->
+  <circle cx="572" cy="30" r="4" fill="#7aa2f7" class="dot-live" style="animation-delay: 0.8s;" filter="url(#glow)" />
+  <text x="586" y="34" class="title" style="fill: #a9c1ff;">CORE STACK &amp; FOCUS</text>
+
+  <!-- Animated Skill / Language Bars -->
+  <g transform="translate(572, 72)">
+    <text x="0" y="0" class="stat-label">Python</text>
+    <text x="290" y="0" text-anchor="end" class="label-sm">DSA · AI/ML</text>
+    <rect x="0" y="7" width="290" height="7" rx="3.5" fill="#1b1524" />
+    <rect x="0" y="7" width="235" height="7" rx="3.5" fill="url(#bar-private)" class="bar-anim" />
+
+    <text x="0" y="38" class="stat-label">Java</text>
+    <text x="290" y="38" text-anchor="end" class="label-sm">OOP · Core CS</text>
+    <rect x="0" y="45" width="290" height="7" rx="3.5" fill="#1b1524" />
+    <rect x="0" y="45" width="205" height="7" rx="3.5" fill="url(#bar-private)" class="bar-anim" />
+
+    <text x="0" y="76" class="stat-label">HTML · CSS · JS</text>
+    <text x="290" y="76" text-anchor="end" class="label-sm">Frontend Web</text>
+    <rect x="0" y="83" width="290" height="7" rx="3.5" fill="#1b1524" />
+    <rect x="0" y="83" width="220" height="7" rx="3.5" fill="url(#bar-public)" class="bar-anim" />
+
+    <text x="0" y="114" class="stat-label">Git &amp; GitHub</text>
+    <text x="290" y="114" text-anchor="end" class="label-sm">Version Control</text>
+    <rect x="0" y="121" width="290" height="7" rx="3.5" fill="#1b1524" />
+    <rect x="0" y="121" width="245" height="7" rx="3.5" fill="url(#bar-public)" class="bar-anim" />
+  </g>
+</svg>
